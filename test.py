@@ -1,1 +1,1 @@
-print('This my two solo commit Yo!')
+print('Здесь как-нибудь потом что-нибудь будет!')
