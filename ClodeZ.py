@@ -17,7 +17,7 @@ print(total)
 
 def count_freq(numbers):
     freq = {}
-    for n in nums:
+    for n in numbers:
         freq[n] = freq.get(n, 0) +1
     return freq
 

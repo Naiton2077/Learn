@@ -17,7 +17,7 @@ Acceptance Criteria:
 '''
 test_numbers = [15, 3, 99, 42, 7, 102, 5]
 list_minus = [-10, -5, -2]
-empty_list = []
+None_list = []
 
 
 def find_max(numbers:list[int]) -> int:
@@ -30,5 +30,5 @@ def find_max(numbers:list[int]) -> int:
     return max_number
 
 print(find_max(test_numbers))
-print(find_max(empty_list))
+print(find_max(None_list))
 print(find_max(list_minus))

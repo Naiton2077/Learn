@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Alice", "age": 25, "is_active": true},
+  {"id": 2, "name": "Bob", "age": 17, "is_active": true},
+  {"id": 3, "name": "Charlie", "age": 30, "is_active": false},
+  {"id": 4, "is_active": true}, 
+  {"id": 5, "name": "Eve", "age": 22, "is_active": true}
+]

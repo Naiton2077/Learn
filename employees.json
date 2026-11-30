@@ -1,0 +1,8 @@
+{
+  "company": "TechCorp",
+  "employees": [
+    {"id": 1, "name": "Alice", "role": "dev", "salary": 5000},
+    {"id": 2, "name": "Bob", "role": "manager", "salary": 7000},
+    {"id": 3, "name": "Charlie", "role": "dev", "salary": 6000}
+  ]
+}
